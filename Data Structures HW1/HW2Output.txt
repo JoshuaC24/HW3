@@ -1,0 +1,108 @@
+Invalid line 3 [] discarded: Expected 3 fields but found 1
+Invalid line 4 [b,,] discarded: Unknown power type ''
+Invalid line 5 [d,FUELOIL,100] discarded: Unknown vehicle type 'd'
+Invalid line 7 [b,FUELOIL, 25] discarded: Size is not an integer: For input string: " 25"
+Invalid line 10 [b,FUELOIL,300 c,GASOLINE,9] discarded: Expected 3 fields but found 5
+Invalid line 11 [c,GASOLINE,-98] discarded: Engine size has to be between 1 and 199.
+Invalid line 12 [c,GASOLINE,20o] discarded: Size is not an integer: For input string: "20o"
+Invalid line 13 [c,GASOLINE] discarded: Expected 3 fields but found 2
+Invalid line 14 [b,FUELOIL,81902] discarded: Boat length has to be between 1 and 1300.
+Strings read: 7
+Valid vehicles read: 9
+
+ String list 
+isEmpty: false
+remove(2): West Long Branch
+List after remove:
+  Monmouth University
+  Boardwalk
+  Great Hall
+  1933
+  Seven Presidents
+  New Jersey
+After add("Hawks"), size: 7
+Iterating with an Iterator:
+  Monmouth University
+  Boardwalk
+  Great Hall
+  1933
+  Seven Presidents
+  New Jersey
+  Hawks
+Number of strings: 7
+Forward ListIterator:
+  Monmouth University
+  Boardwalk
+  Great Hall
+  1933
+  Seven Presidents
+  New Jersey
+  Hawks
+Reverse ListIterator:
+  Hawks
+  New Jersey
+  Seven Presidents
+  1933
+  Great Hall
+  Boardwalk
+  Monmouth University
+
+ Vehicle list 
+isEmpty: false
+remove(1): Boat [Power Source: GASOLINE, Boat Length: 100]
+List after remove:
+  Car [Power Source: GASOLINE, Engine Size: 4]
+  Car [Power Source: FUELOIL, Engine Size: 6]
+  Car [Power Source: DEISEL, Engine Size: 6]
+  Boat [Power Source: ELECTRICITY, Boat Length: 300]
+  Car [Power Source: ELECTRICITY, Engine Size: 10]
+  Car [Power Source: FUELOIL, Engine Size: 9]
+  Boat [Power Source: ELECTRICITY, Boat Length: 42]
+  Car [Power Source: GASOLINE, Engine Size: 4]
+After add(Airplane), size: 9
+Iterating:
+  Car [Power Source: GASOLINE, Engine Size: 4]
+  Car [Power Source: FUELOIL, Engine Size: 6]
+  Car [Power Source: DEISEL, Engine Size: 6]
+  Boat [Power Source: ELECTRICITY, Boat Length: 300]
+  Car [Power Source: ELECTRICITY, Engine Size: 10]
+  Car [Power Source: FUELOIL, Engine Size: 9]
+  Boat [Power Source: ELECTRICITY, Boat Length: 42]
+  Car [Power Source: GASOLINE, Engine Size: 4]
+  Airplane power source: ELECTRICITY
+contains(Car [Power Source: GASOLINE, Engine Size: 4]): true
+contains(Boat [Power Source: GASOLINE, Boat Length: 1]): false
+Number of vehicles: 9
+Forward ListIterator:
+  Car [Power Source: GASOLINE, Engine Size: 4]
+  Car [Power Source: FUELOIL, Engine Size: 6]
+  Car [Power Source: DEISEL, Engine Size: 6]
+  Boat [Power Source: ELECTRICITY, Boat Length: 300]
+  Car [Power Source: ELECTRICITY, Engine Size: 10]
+  Car [Power Source: FUELOIL, Engine Size: 9]
+  Boat [Power Source: ELECTRICITY, Boat Length: 42]
+  Car [Power Source: GASOLINE, Engine Size: 4]
+  Airplane power source: ELECTRICITY
+Reverse ListIterator:
+  Airplane power source: ELECTRICITY
+  Car [Power Source: GASOLINE, Engine Size: 4]
+  Boat [Power Source: ELECTRICITY, Boat Length: 42]
+  Car [Power Source: FUELOIL, Engine Size: 9]
+  Car [Power Source: ELECTRICITY, Engine Size: 10]
+  Boat [Power Source: ELECTRICITY, Boat Length: 300]
+  Car [Power Source: DEISEL, Engine Size: 6]
+  Car [Power Source: FUELOIL, Engine Size: 6]
+  Car [Power Source: GASOLINE, Engine Size: 4]
+Testing remove(Object):
+Vehicle to remove: Car [Power Source: GASOLINE, Engine Size: 4]
+Vehicle removed: true
+List after remove(Object):
+  Car [Power Source: FUELOIL, Engine Size: 6]
+  Car [Power Source: DEISEL, Engine Size: 6]
+  Boat [Power Source: ELECTRICITY, Boat Length: 300]
+  Car [Power Source: ELECTRICITY, Engine Size: 10]
+  Car [Power Source: FUELOIL, Engine Size: 9]
+  Boat [Power Source: ELECTRICITY, Boat Length: 42]
+  Car [Power Source: GASOLINE, Engine Size: 4]
+  Airplane power source: ELECTRICITY
+Final size: 8

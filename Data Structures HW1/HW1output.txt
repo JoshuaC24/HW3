@@ -1,0 +1,48 @@
+First: null
+Removed first: null
+Last: null
+Number of Vehicles in list: 0
+Is list empty: true
+Entire list: 
+The vehicle list is empty.
+Boat length has to be between 1 and 1300.
+edu.monmouth.vehicle.BoatException: Boat length has to be between 1 and 1300.
+	at edu.monmouth.vehicle.Boat.setBoatLength(Boat.java:34)
+	at edu.monmouth.vehicle.Boat.<init>(Boat.java:10)
+	at edu.monmouth.hw1.HW1.main(HW1.java:58)
+Engine size has to be between 1 and 199.
+edu.monmouth.vehicle.CarException: Engine size has to be between 1 and 199.
+	at edu.monmouth.vehicle.Car.setEngineSize(Car.java:35)
+	at edu.monmouth.vehicle.Car.<init>(Car.java:9)
+	at edu.monmouth.hw1.HW1.main(HW1.java:64)
+After inserting Vehicles: 
+Car [Power Type: DEISEL, Engine Size: 4]
+Car [Power Type: ELECTRICITY, Engine Size: 12]
+Boat [Power Type: DEISEL, Boat Length: 500]
+Boat [Power Type: GASOLINE, Boat Length: 12]
+
+After adding another Vehicle to end: 
+Car [Power Type: DEISEL, Engine Size: 4]
+Car [Power Type: ELECTRICITY, Engine Size: 12]
+Boat [Power Type: DEISEL, Boat Length: 500]
+Boat [Power Type: GASOLINE, Boat Length: 12]
+Car [Power Type: GASOLINE, Engine Size: 10]
+
+First: Car [Power Type: DEISEL, Engine Size: 4]
+Last: Car [Power Type: GASOLINE, Engine Size: 10]
+Removed first: Car [Power Type: DEISEL, Engine Size: 4]
+list after removing first: 
+Car [Power Type: ELECTRICITY, Engine Size: 12]
+Boat [Power Type: DEISEL, Boat Length: 500]
+Boat [Power Type: GASOLINE, Boat Length: 12]
+Car [Power Type: GASOLINE, Engine Size: 10]
+
+list after adding another Vehicle: 
+Boat [Power Type: FUELOIL, Boat Length: 900]
+Car [Power Type: ELECTRICITY, Engine Size: 12]
+Boat [Power Type: DEISEL, Boat Length: 500]
+Boat [Power Type: GASOLINE, Boat Length: 12]
+Car [Power Type: GASOLINE, Engine Size: 10]
+
+Number of Vehicles in list: 5
+Is list empty: false
